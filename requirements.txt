@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+lightgbm
+torch
+transformers
+datasets
+evaluate
+rouge_score
+sacrebleu
+accelerate
+kagglehub
