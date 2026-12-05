@@ -1,78 +1,45 @@
-====================================================================
-1. PATH: A1_Imbalanced_Tabular_Classification/data/README.md
-====================================================================
-# Dataset Access: Imbalanced Tabular Classification (Task A1)
+# AI101 Machine Learning Assignment — Roll No. 70177630
 
-- **Source:** OpenML / Scikit-Learn / UCI Machine Learning Repository (Credit Card Fraud / Bank Marketing)
-- **Preprocessing:** Stratified `70/15/15` split (`seed=42`) with training-only feature scaling and class-imbalance handling.
+**Student Roll No.:** 70177630  
+**Course:** AI101 — Machine Learning  
+**Instructor:** Dr. Muhammad Awais, AI Architect  
+**Department:** Department of Intelligent Systems, The University of Lahore  
+**Repository:** https://github.com/ayyanmahmood68/AI101-ML-Assignment-70177630  
 
-====================================================================
-2. PATH: A2_Wine_Quality_Regression_Classification/data/README.md
-====================================================================
-# Dataset Access: UCI Wine Quality (Task A2)
+---
 
-- **Source:** UCI Machine Learning Repository (`winequality-red.csv` & `winequality-white.csv`)
-- **Direct URL:** https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/
-- **Preprocessing:** Combined red and white datasets (`6,497` raw rows) and removed `1,177` exact duplicates (`5,320` unique rows).
+## Repository Overview & Task Index
 
-====================================================================
-3. PATH: A3_Time_Series_Forecasting/data/README.md
-====================================================================
-# Dataset Access: Multi-Horizon Time-Series Forecasting (Task A3)
+| Task ID | Track & Topic | Executed Notebook | Final 2-Page PDF Report | LaTeX Source |
+| :--- | :--- | :--- | :--- | :--- |
+| A1 | Imbalanced Tabular Classification | [A1_notebook.ipynb](A1_Imbalanced_Tabular_Classification/A1_notebook.ipynb) | [70177630_A1_Report.pdf](A1_Imbalanced_Tabular_Classification/report/70177630_A1_Report.pdf) | [70177630_A1_Report.tex](A1_Imbalanced_Tabular_Classification/report/source/70177630_A1_Report.tex) |
+| A2 | Wine Quality (Regression + Classification) | [A2_notebook.ipynb](A2_Wine_Quality_Regression_Classification/A2_notebook.ipynb) | [70177630_A2_Report.pdf](A2_Wine_Quality_Regression_Classification/report/70177630_A2_Report.pdf) | [70177630_A2_Report.tex](A2_Wine_Quality_Regression_Classification/report/source/70177630_A2_Report.tex) |
+| A3 | Multi-Horizon Time-Series Forecasting | [A3_notebook.ipynb](A3_Time_Series_Forecasting/A3_notebook.ipynb) | [70177630_A3_Report.pdf](A3_Time_Series_Forecasting/report/70177630_A3_Report.pdf) | [70177630_A3_Report.tex](A3_Time_Series_Forecasting/report/source/70177630_A3_Report.tex) |
+| B1 | Ensemble Learning & Feature Engineering | [B1_notebook.ipynb](B1_Ensemble_Feature_Engineering/B1_notebook.ipynb) | [70177630_B1_Report.pdf](B1_Ensemble_Feature_Engineering/report/70177630_B1_Report.pdf) | [70177630_B1_Report.tex](B1_Ensemble_Feature_Engineering/report/source/70177630_B1_Report.tex) |
+| B2 | CNN & Transfer Learning Image Classification | [B2_notebook.ipynb](B2_CNN_Transfer_Learning/B2_notebook.ipynb) | [70177630_B2_Report.pdf](B2_CNN_Transfer_Learning/report/70177630_B2_Report.pdf) | [70177630_B2_Report.tex](B2_CNN_Transfer_Learning/report/source/70177630_B2_Report.tex) |
+| B3 | Clustering & Dimensionality Reduction | [B3_notebook.ipynb](B3_Clustering_Dimensionality_Reduction/B3_notebook.ipynb) | [70177630_B3_Report.pdf](B3_Clustering_Dimensionality_Reduction/report/70177630_B3_Report.pdf) | [70177630_B3_Report.tex](B3_Clustering_Dimensionality_Reduction/report/source/70177630_B3_Report.tex) |
+| C1 | Probability Calibration & Cost-Sensitive Learning | [C1_notebook.ipynb](C1_Calibration_Cost_Sensitive/C1_notebook.ipynb) | [70177630_C1_Report.pdf](C1_Calibration_Cost_Sensitive/report/70177630_C1_Report.pdf) | [70177630_C1_Report.tex](C1_Calibration_Cost_Sensitive/report/source/70177630_C1_Report.tex) |
+| C2 | Transformer Sequence Text Classification | [C2_notebook.ipynb](C2_Transformer_Text_Classification/C2_notebook.ipynb) | [70177630_C2_Report.pdf](C2_Transformer_Text_Classification/report/70177630_C2_Report.pdf) | [70177630_C2_Report.tex](C2_Transformer_Text_Classification/report/source/70177630_C2_Report.tex) |
+| C3 | 20 Newsgroups Multi-Class Topic Classification | [C3_notebook.ipynb](C3_20Newsgroups_Topic_Classification/C3_notebook.ipynb) | [70177630_C3_Report.pdf](C3_20Newsgroups_Topic_Classification/report/70177630_C3_Report.pdf) | [70177630_C3_Report.tex](C3_20Newsgroups_Topic_Classification/report/source/70177630_C3_Report.tex) |
 
-- **Source:** OpenML / UCI / Statsmodels Benchmark Time-Series Dataset
-- **Preprocessing:** Chronological `70/15/15` split without shuffling; lag and rolling-window features computed strictly from past observations.
+---
 
-====================================================================
-4. PATH: B1_Ensemble_Feature_Engineering/data/README.md
-====================================================================
-# Dataset Access: Ensemble Learning & Feature Engineering (Task B1)
+## Directory Structure
 
-- **Source:** OpenML / UCI Structured Tabular Dataset
-- **Preprocessing:** Leakage-free encoding, imputation, and domain interaction features fitted exclusively on the training partition (`seed=42`).
-
-====================================================================
-5. PATH: B2_CNN_Transfer_Learning/data/README.md
-====================================================================
-# Dataset Access: Image Classification with CNNs & Transfer Learning (Task B2)
-
-- **Source:** Torchvision / Hugging Face Vision Benchmark Dataset
-- **Preprocessing:** Standardized resizing, ImageNet channel normalization, and training-only random spatial augmentations (`seed=42`).
-
-====================================================================
-6. PATH: B3_Clustering_Dimensionality_Reduction/data/README.md
-====================================================================
-# Dataset Access: Clustering & Dimensionality Reduction (Task B3)
-
-- **Source:** UCI / Scikit-Learn Multivariate Dataset
-- **Preprocessing:** Duplicate removal, missing-value check, and `StandardScaler` feature normalization prior to PCA/UMAP and clustering.
-
-====================================================================
-7. PATH: C1_Calibration_Cost_Sensitive/data/README.md
-====================================================================
-# Dataset Access: Probability Calibration & Cost-Sensitive Learning (Task C1)
-
-- **Source:** UCI / OpenML Binary Risk & Churn Dataset
-- **Preprocessing:** Stratified `70/15/15` split (`seed=42`) with validation-set isotonic/sigmoid calibration and cost-matrix threshold selection.
-
-====================================================================
-8. PATH: C2_Transformer_Text_Classification/data/README.md
-====================================================================
-# Dataset Access: Transformer Sequence Text Classification (Task C2)
-
-- **Source:** Hugging Face `datasets` NLP Text Classification Benchmark
-- **Preprocessing:** Text normalization, deduplication, and subword tokenization (`seed=42`) with stratified `70/15/15` splits.
-
-====================================================================
-9. PATH: C3_20Newsgroups_Topic_Classification/data/README.md
-====================================================================
-# Dataset Access: 20 Newsgroups (Task C3)
-
-- **Source:** Hugging Face (`SetFit/20_newsgroups`) / Scikit-Learn (`sklearn.datasets.fetch_20newsgroups`)
-- **Original Archive:** http://qwone.com/~jason/20Newsgroups/
-- **Leakage Control:** Metadata-stripped corpus (`headers`, `footers`, and `quotes` removed)
-
-## How to Load in Python
-```python
-from datasets import load_dataset
-ds = load_dataset("SetFit/20_newsgroups")
+```text
+AI101-ML-Assignment-70177630/
+├── README.md
+├── AI_DISCLOSURE.md
+├── requirements.txt
+├── .gitignore
+└── <Task_Folder>/
+    ├── <TaskID>_notebook.ipynb          # Executed Google Colab notebook (seed=42)
+    ├── data/
+    │   └── README.md                    # Dataset source URLs & loading instructions
+    ├── figures/
+    │   ├── <TaskID>_fig1_eda.png        # High-resolution (300 DPI) EDA figure
+    │   └── <TaskID>_fig2_results.png    # High-resolution (300 DPI) evaluation figure
+    └── report/
+        ├── 70177630_<TaskID>_Report.pdf # Compiled 2-page IEEE PDF report
+        └── source/
+            └── 70177630_<TaskID>_Report.tex
