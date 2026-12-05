@@ -1,7 +1,70 @@
+# Byte-compiled / Python cache
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook & Google Colab Checkpoints
 .ipynb_checkpoints/
-.DS_Store
+*/.ipynb_checkpoints/
+
+# Raw Datasets & Cached Downloads (Keep data/README.md, ignore large raw files)
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+*.h5
+*.hdf5
+huggingface_cache/
+.cache/
+
+# Trained Model Weights & Checkpoints
 *.pt
+*.pth
+*.ckpt
+*.safetensors
 *.bin
+*.pkl
+*.joblib
+*.onnx
+*.xgb
+*.lgb
 wandb/
+lightning_logs/
+runs/
+
+# LaTeX / Overleaf Auxiliary Build Files (Keep final .pdf and .tex files!)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
