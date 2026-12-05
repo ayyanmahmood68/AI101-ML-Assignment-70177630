@@ -1,21 +1,78 @@
-# AI101 Machine Learning Assignment — Roll No. 70177630
+====================================================================
+1. PATH: A1_Imbalanced_Tabular_Classification/data/README.md
+====================================================================
+# Dataset Access: Imbalanced Tabular Classification (Task A1)
 
-**Student Roll No.:** 70177630  
-**Course:** AI101 — Machine Learning  
-**Instructor:** Dr. Muhammad Awais, AI Architect  
-**Department:** Department of Intelligent Systems, The University of Lahore  
-**Repository:** https://github.com/ayyanmahmood68/AI101-ML-Assignment-70177630  
+- **Source:** OpenML / Scikit-Learn / UCI Machine Learning Repository (Credit Card Fraud / Bank Marketing)
+- **Preprocessing:** Stratified `70/15/15` split (`seed=42`) with training-only feature scaling and class-imbalance handling.
 
----
+====================================================================
+2. PATH: A2_Wine_Quality_Regression_Classification/data/README.md
+====================================================================
+# Dataset Access: UCI Wine Quality (Task A2)
 
-## Repository Overview & Task Index
+- **Source:** UCI Machine Learning Repository (`winequality-red.csv` & `winequality-white.csv`)
+- **Direct URL:** https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/
+- **Preprocessing:** Combined red and white datasets (`6,497` raw rows) and removed `1,177` exact duplicates (`5,320` unique rows).
 
-This repository contains complete, reproducible implementations, executed Google Colab notebooks, EDA/evaluation figures, and two-page IEEE conference-style PDF reports across all **9 tasks (Tracks A, B, and C)**.
+====================================================================
+3. PATH: A3_Time_Series_Forecasting/data/README.md
+====================================================================
+# Dataset Access: Multi-Horizon Time-Series Forecasting (Task A3)
 
-| Task ID | Track & Topic | Executed Notebook | Final 2-Page PDF Report | LaTeX Source |
-| :--- | :--- | :--- | :--- | :--- |
-| **A1** | Imbalanced Tabular Classification | [A1_notebook.ipynb](A1_Imbalanced_Tabular_Classification/A1_notebook.ipynb) | [70177630_A1_Report.pdf](A1_Imbalanced_Tabular_Classification/report/70177630_A1_Report.pdf) | [70177630_A1_Report.tex](A1_Imbalanced_Tabular_Classification/report/source/70177630_A1_Report.tex) |
-| **A2** | Wine Quality (Regression + Classification) | [A2_notebook.ipynb](A2_Wine_Quality_Regression_Classification/A2_notebook.ipynb) | [70177630_A2_Report.pdf](A2_Wine_Quality_Regression_Classification/report/70177630_A2_Report.pdf) | [70177630_A2_Report.tex](A2_Wine_Quality_Regression_Classification/report/source/70177630_A2_Report.tex) |
-| **A3** | Multi-Horizon Time-Series Forecasting | [A3_notebook.ipynb](A3_Time_Series_Forecasting/A3_notebook.ipynb) | [70177630_A3_Report.pdf](A3_Time_Series_Forecasting/report/70177630_A3_Report.pdf) | [70177630_A3_Report.tex](A3_Time_Series_Forecasting/report/source/70177630_A3_Report.tex) |
-| **B1** | Ensemble Learning & Feature Engineering | [B1_notebook.ipynb](B1_Ensemble_Feature_Engineering/B1_notebook.ipynb) | [70177630_B1_Report.pdf](B1_Ensemble_Feature_Engineering/report/70177630_B1_Report.pdf) | [70177630_B1_Report.tex](B1_Ensemble_Feature_Engineering/report/source/70177630_B1_Report.tex) |
-| **B2** | CNN & Transfer Learning Image Classification | [B2_notebook.ipynb](B2_CNN_Transfer_Learning/B2_notebook.ipynb) | [70177630_B2_Report.pdf](B2_CNN_Transfer_Learning/report/70177630_B2_Report.pdf) | [70177630_B2_Report.tex](B2_CNN_Transfer_Learning/report/source/70177630_B2_Report
+- **Source:** OpenML / UCI / Statsmodels Benchmark Time-Series Dataset
+- **Preprocessing:** Chronological `70/15/15` split without shuffling; lag and rolling-window features computed strictly from past observations.
+
+====================================================================
+4. PATH: B1_Ensemble_Feature_Engineering/data/README.md
+====================================================================
+# Dataset Access: Ensemble Learning & Feature Engineering (Task B1)
+
+- **Source:** OpenML / UCI Structured Tabular Dataset
+- **Preprocessing:** Leakage-free encoding, imputation, and domain interaction features fitted exclusively on the training partition (`seed=42`).
+
+====================================================================
+5. PATH: B2_CNN_Transfer_Learning/data/README.md
+====================================================================
+# Dataset Access: Image Classification with CNNs & Transfer Learning (Task B2)
+
+- **Source:** Torchvision / Hugging Face Vision Benchmark Dataset
+- **Preprocessing:** Standardized resizing, ImageNet channel normalization, and training-only random spatial augmentations (`seed=42`).
+
+====================================================================
+6. PATH: B3_Clustering_Dimensionality_Reduction/data/README.md
+====================================================================
+# Dataset Access: Clustering & Dimensionality Reduction (Task B3)
+
+- **Source:** UCI / Scikit-Learn Multivariate Dataset
+- **Preprocessing:** Duplicate removal, missing-value check, and `StandardScaler` feature normalization prior to PCA/UMAP and clustering.
+
+====================================================================
+7. PATH: C1_Calibration_Cost_Sensitive/data/README.md
+====================================================================
+# Dataset Access: Probability Calibration & Cost-Sensitive Learning (Task C1)
+
+- **Source:** UCI / OpenML Binary Risk & Churn Dataset
+- **Preprocessing:** Stratified `70/15/15` split (`seed=42`) with validation-set isotonic/sigmoid calibration and cost-matrix threshold selection.
+
+====================================================================
+8. PATH: C2_Transformer_Text_Classification/data/README.md
+====================================================================
+# Dataset Access: Transformer Sequence Text Classification (Task C2)
+
+- **Source:** Hugging Face `datasets` NLP Text Classification Benchmark
+- **Preprocessing:** Text normalization, deduplication, and subword tokenization (`seed=42`) with stratified `70/15/15` splits.
+
+====================================================================
+9. PATH: C3_20Newsgroups_Topic_Classification/data/README.md
+====================================================================
+# Dataset Access: 20 Newsgroups (Task C3)
+
+- **Source:** Hugging Face (`SetFit/20_newsgroups`) / Scikit-Learn (`sklearn.datasets.fetch_20newsgroups`)
+- **Original Archive:** http://qwone.com/~jason/20Newsgroups/
+- **Leakage Control:** Metadata-stripped corpus (`headers`, `footers`, and `quotes` removed)
+
+## How to Load in Python
+```python
+from datasets import load_dataset
+ds = load_dataset("SetFit/20_newsgroups")
