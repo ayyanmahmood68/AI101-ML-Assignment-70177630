@@ -1,0 +1,15 @@
+====================================================================
+1. FILE NAME: A2_Concrete_Strength/data/README.md
+====================================================================
+# Dataset Access: Concrete Compressive Strength (Task A2)
+
+- **Source:** UCI Machine Learning Repository (ID 165)
+- **URL:** https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
+- **License:** CC BY 4.0
+
+## How to Load in Python
+```python
+from ucimlrepo import fetch_ucirepo
+concrete = fetch_ucirepo(id=165)
+X = concrete.data.features
+y = concrete.data.targets
